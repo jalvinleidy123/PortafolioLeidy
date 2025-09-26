@@ -1,0 +1,141 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fondo general */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2c2c2c;
+  line-height: 1.6;
+  background: linear-gradient(135deg, #dbe6f6, #c5796d);
+  min-height: 100vh;
+}
+
+/* NAV */
+.navbar {
+  background: #35477d;
+  padding: 15px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.1rem;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+.navbar a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 3px;
+  background: #f6d743;
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+
+.navbar a:hover {
+  color: #f6d743;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+
+/* Contenedor */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  backdrop-filter: blur(8px);
+  animation: fadeIn 1.2s ease;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #35477d;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+header img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 5px solid #f6d743;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+header img:hover {
+  transform: scale(1.1) rotate(3deg);
+}
+
+/* Main */
+main {
+  background: #eaf0f9;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+main h2 {
+  font-size: 1.9rem;
+  margin-top: 25px;
+  margin-bottom: 12px;
+  color: #35477d;
+  border-left: 6px solid #f6d743;
+  padding-left: 10px;
+  font-family: cursive;
+}
+
+main p {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+/* Footer */
+footer {
+  background-color: #35477d;
+  text-align: center;
+  padding: 12px;
+  border-radius: 12px;
+  margin-top: 20px;
+  color: #fff;
+  font-size: 1rem;
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
